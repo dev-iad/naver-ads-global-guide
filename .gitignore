@@ -27,3 +27,4 @@ npm-debug.log*
 
 # MD
 page-guide.md
+.claude/
