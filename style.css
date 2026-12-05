@@ -314,3 +314,5 @@ footer p + p { margin-top: 6px; }
 
 /* Shared partial placeholders (avoid layout jump while loading) */
 #site-header { min-height: 65px; }
+
+.c3 { background: linear-gradient(135deg, #1e3a8a, #0d9488); }
