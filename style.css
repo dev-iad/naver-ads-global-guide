@@ -337,3 +337,20 @@ footer p + p { margin-top: 6px; }
 .toc a:hover { color: var(--brand-dark); text-decoration: underline; }
 .article ul.plain { margin: 0 0 16px 22px; }
 .article details { background: var(--bg-alt); }
+
+.c6 { background: linear-gradient(135deg, #b45309, #0d9488); }
+
+/* Budget calculator */
+.calc { border: 1px solid var(--line); border-radius: 18px; padding: 22px; margin: 18px 0; background: var(--bg-alt); }
+.calc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.calc label { display: grid; gap: 6px; font-weight: 600; font-size: .9rem; }
+.calc .wide { grid-column: 1 / -1; }
+.calc input { width: 100%; font: inherit; font-weight: 400; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 11px 14px; }
+.calc input:focus { outline: 2px solid var(--brand); outline-offset: 1px; border-color: var(--brand); }
+.calc-out { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 18px; }
+.calc-out > div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+.calc-out span { display: block; font-size: .82rem; color: var(--ink-2); }
+.calc-out b { display: block; font-size: 1.35rem; color: var(--brand-dark); margin-top: 2px; word-break: break-all; }
+@media (prefers-color-scheme: dark) { .calc-out b { color: var(--brand); } }
+.calc-out .wide { grid-column: 1 / -1; background: var(--brand-soft); border-color: transparent; }
+@media (max-width: 640px) { .calc-grid, .calc-out { grid-template-columns: 1fr; } }
