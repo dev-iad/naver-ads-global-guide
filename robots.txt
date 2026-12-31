@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://korea-naver-ads.moni.kr/sitemap.xml
